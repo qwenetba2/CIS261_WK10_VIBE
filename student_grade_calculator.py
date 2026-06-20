@@ -1,3 +1,9 @@
+#Diane Sproule
+#CIS261
+#WK10 VIBE CODING
+
+
+
 """Student Grade Calculator
 
 This program manages student records and calculates grades for three tests.
